@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="controller/css/estilos.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo-container">
+            
+            <h2>COMPUTOS</h2>
+        </div>
+    </header>
+
+    <main class="container">
+        <form class="login-box" action="controller/inicio.php" method="POST">
+            <h2>BIENVENIDO DE NUEVO</h2>
+
+            <label for="documento">Documento</label>
+            <input type="int" id="documento" name="documento" placeholder="Ingrese su documento" required>
+
+            <label for="contrasena">Contraseña</label>
+            <input type="password" id="contrasea" name="contrasena" placeholder="ingrese su contrasena" required>
+
+            <p class="forgot-password">Forgot your password?</p>
+
+            <input type="submit" name="inicio" id="inicio" value="Validar" classs="btn-login">
+
+        </form>
+    </main>
+</body>
+</html>
